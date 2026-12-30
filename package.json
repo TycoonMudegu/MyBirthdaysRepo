@@ -1,0 +1,10 @@
+{
+  "name": "my-birthdays-repo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check app.js && node --check desk.js && node --check data.js && node --check pig.js && node --check assets/vendor/splash.js"
+  }
+}
